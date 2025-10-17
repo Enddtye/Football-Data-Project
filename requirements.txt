@@ -1,0 +1,13 @@
+# ==============================================
+# Dependencies
+# ==============================================
+
+# Web dashboard
+streamlit
+
+# Data manipulation and visualization
+pandas
+altair
+
+# Environment variables management
+python-dotenv

@@ -1,0 +1,29 @@
+# ==============================================
+# .gitignore — Empêche d'envoyer les fichiers sensibles
+# ==============================================
+
+# --- Contenu des dossiers de données ---
+bdd/*.db
+bdd/*.sqlite
+bdd/*.sqlite3
+data/**/*.json
+
+# --- Clés et variables secrètes ---
+.env
+*.env
+
+# --- Fichiers Python temporaires ---
+__pycache__/
+*.pyc
+
+# --- Environnements virtuels ---
+.venv/
+venv/
+
+# --- Fichiers / dossiers IDE ---
+.vscode/
+.idea/
+
+# --- Divers fichiers de log ou backup (facultatif) ---
+*.log
+*.bak
